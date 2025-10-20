@@ -1,0 +1,6 @@
+{
+  "git.enabled": false,
+  "scm.showActionButton": false,
+  "git.showActionButton": "never",
+  "git.useEditorAsCommitInput": false
+}
