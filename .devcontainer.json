@@ -3,5 +3,14 @@
     "image": "srcml/codespaces",
     "settings": {
         "terminal.integrated.shell.linux": "/bin/bash"
+    },
+    "customizations": {
+    "vscode": {
+        "settings": {
+            "git.enabled": false,
+            "scm.showActionButton": false,
+            "git.showActionButton": "never",
+            "git.useEditorAsCommitInput": false
+        }
     }
 }
