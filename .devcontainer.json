@@ -7,11 +7,27 @@
     "customizations": {
         "vscode": {
             "settings": {
+                // keep Git GUI off
                 "git.enabled": false,
                 "scm.showActionButton": false,
                 "git.showActionButton": "never",
-                "git.useEditorAsCommitInput": false
-            }
+                "git.useEditorAsCommitInput": false,
+
+                // kill Copilot Agent Mode UI/onboarding
+                "chat.agent.enabled": false,
+                "chat.extensionTools.enabled": false,
+
+                // stop the Welcome / Getting Started page
+                "workbench.startupEditor": "none",
+
+                // hide Copilot status icon from the status bar
+                "github.copilot.statusBar": "off"
+            },
+            "extensions": [
+                // keep only your language tools
+                "ms-vscode.cpptools",
+                "twxs.cmake"
+            ]
         }
     }
 }
